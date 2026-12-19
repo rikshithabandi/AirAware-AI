@@ -11,6 +11,9 @@ After building my first AirAware project, I took it a step further by developing
 Explore live air-quality monitoring, pollutant concentrations, forecasts, health advisories and personalized Google Gemini AI recommendations.
 
 ---
+## 📸 Dashboard Preview
+
+![AirAware AI Dashboard](dashboard.png)
 
 ## ✨ Key Features
 
