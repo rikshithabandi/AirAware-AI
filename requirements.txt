@@ -1,7 +1,9 @@
-﻿streamlit
+﻿
+streamlit
 pandas
 numpy
 matplotlib
+plotly
 scikit-learn
 joblib
 requests
