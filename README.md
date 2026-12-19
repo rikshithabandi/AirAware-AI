@@ -74,6 +74,79 @@ Machine Learning and Deep Learning approaches were explored using historical PM2
 - Updates the dataset and commits changes to GitHub when new records are available.
 
 ---
+## 📂 Repository Details
+
+The repository contains the main dashboard, data collection scripts, data preprocessing utilities, machine learning experiments, deep learning experiments and automation workflows.
+
+### Main Application
+- `dashboard.py` – Main Streamlit application containing live air-quality monitoring, visualizations, forecasts and Google Gemini AI recommendations.
+
+### Data Collection
+- `download_data.py` – Downloads air-quality data.
+- `download_hyderabad.py` – Collects Hyderabad air-quality data.
+- `download_mumbai.py` – Collects Mumbai air-quality data.
+- `download_new_stations.py` – Collects data from additional monitoring stations.
+- `find_stations.py` – Helps identify monitoring stations.
+- `get_sensor.py` – Retrieves sensor information.
+
+### Data Cleaning and Integration
+- `clean_data.py`
+- `clean_hyderabad.py`
+- `clean_mumbai.py`
+- `clean_new_stations.py`
+- `combine_data.py`
+- `combine_all_stations.py`
+
+These scripts support cleaning, preparing and combining historical air-quality datasets.
+
+### Data Analysis and Visualization
+- `analyze_gaps.py`
+- `analyze_mumbai_errors.py`
+- `analyze_stations_v2.py`
+- `check_outliers.py`
+- `check_repeated.py`
+- `check_sensor_history.py`
+- `inspect_mumbai_dates.py`
+- `plot_mumbai.py`
+- `station_boxplot_v2.py`
+- `visualize_data.py`
+
+These scripts support exploratory data analysis, data-quality investigation, station comparisons and visualizations.
+
+### Machine Learning and Deep Learning
+- `train_ml.py`
+- `train_ml_v2.py`
+- `train_gradient.py`
+- `train_lstm.py`
+- `feature_importance.py`
+- `predict.py`
+
+These scripts contain machine-learning and deep-learning experiments, model training and prediction workflows.
+
+### Model Evaluation and Comparison
+- `compare_baseline.py`
+- `compare_fair.py`
+- `compare_flagged_models.py`
+- `compare_ml_outliers.py`
+- `compare_outliers.py`
+- `compare_stations_v2.py`
+- `plot_predictions.py`
+- `test_model.py`
+
+These scripts support model evaluation, prediction comparisons and investigation of unusual observations.
+
+### Automated Data Updates
+- `update_air_quality.py` – Fetches new OpenAQ observations and updates the combined dataset.
+- `.github/workflows/daily-update.yml` – GitHub Actions workflow scheduled to run the data-update script daily.
+
+### Important Data and Model Files
+- `airaware_dataset_v2_flagged.csv` – Combined historical air-quality dataset with high-PM2.5 flags.
+- `airaware_model_v2.pkl` – Saved Random Forest model.
+- `model_features_v2.pkl` – Saved model feature information.
+- `airaware_lstm.pth` – Saved LSTM experiment weights.
+- `requirements.txt` – Python dependencies.
+
+The analysis and experiment scripts are supporting development files; `dashboard.py` is the main application entry point.
 
 ## 🛠️ Technology Stack
 
