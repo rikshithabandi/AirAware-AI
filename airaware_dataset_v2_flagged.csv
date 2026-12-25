@@ -1295,6 +1295,7 @@ Date,PM2.5,Unit,Coverage,Station,City,High_PM25_Flag
 2026-12-21,207.0,µg/m³,100.0,Delhi Anand Vihar,Delhi,False
 2026-12-22,191.0,µg/m³,100.0,Delhi Anand Vihar,Delhi,False
 2026-12-23,202.0,µg/m³,71.0,Delhi Anand Vihar,Delhi,False
+2026-12-24,232.0,µg/m³,13.0,Delhi Anand Vihar,Delhi,False
 2018-03-09,278.0,µg/m³,17.0,Delhi ITO,Delhi,False
 2018-03-10,161.0,µg/m³,42.0,Delhi ITO,Delhi,False
 2018-03-11,127.0,µg/m³,83.0,Delhi ITO,Delhi,False
@@ -2273,6 +2274,7 @@ Date,PM2.5,Unit,Coverage,Station,City,High_PM25_Flag
 2026-12-21,266.0,µg/m³,100.0,Delhi ITO,Delhi,False
 2026-12-22,262.0,µg/m³,25.0,Delhi ITO,Delhi,False
 2026-12-23,260.0,µg/m³,71.0,Delhi ITO,Delhi,False
+2026-12-24,286.0,µg/m³,13.0,Delhi ITO,Delhi,False
 2018-03-09,135.0,µg/m³,17.0,Hyderabad Sanathnagar,Hyderabad,False
 2018-03-10,126.0,µg/m³,42.0,Hyderabad Sanathnagar,Hyderabad,False
 2018-03-11,146.0,µg/m³,83.0,Hyderabad Sanathnagar,Hyderabad,False
@@ -3960,6 +3962,7 @@ Date,PM2.5,Unit,Coverage,Station,City,High_PM25_Flag
 2026-12-21,59.9,µg/m³,100.0,Hyderabad Sanathnagar,Hyderabad,False
 2026-12-22,64.9,µg/m³,100.0,Hyderabad Sanathnagar,Hyderabad,False
 2026-12-23,49.4,µg/m³,29.0,Hyderabad Sanathnagar,Hyderabad,False
+2026-12-24,60.0,µg/m³,13.0,Hyderabad Sanathnagar,Hyderabad,False
 2016-03-22,54.5,µg/m³,108.0,Hyderabad Zoo Park,Hyderabad,False
 2016-03-23,66.5,µg/m³,163.0,Hyderabad Zoo Park,Hyderabad,False
 2016-03-24,72.2,µg/m³,175.0,Hyderabad Zoo Park,Hyderabad,False
@@ -6164,6 +6167,7 @@ Date,PM2.5,Unit,Coverage,Station,City,High_PM25_Flag
 2026-12-21,48.1,µg/m³,100.0,Hyderabad Zoo Park,Hyderabad,False
 2026-12-22,60.8,µg/m³,100.0,Hyderabad Zoo Park,Hyderabad,False
 2026-12-23,51.2,µg/m³,71.0,Hyderabad Zoo Park,Hyderabad,False
+2026-12-24,71.9,µg/m³,13.0,Hyderabad Zoo Park,Hyderabad,False
 2019-06-28,4.56,µg/m³,113.0,Mumbai Colaba,Mumbai,False
 2019-06-29,5.92,µg/m³,200.0,Mumbai Colaba,Mumbai,False
 2019-06-30,6.21,µg/m³,200.0,Mumbai Colaba,Mumbai,False
@@ -7580,6 +7584,7 @@ Date,PM2.5,Unit,Coverage,Station,City,High_PM25_Flag
 2026-12-21,55.0,µg/m³,79.0,Mumbai Colaba,Mumbai,False
 2026-12-22,68.8,µg/m³,100.0,Mumbai Colaba,Mumbai,False
 2026-12-23,71.6,µg/m³,71.0,Mumbai Colaba,Mumbai,False
+2026-12-24,48.4,µg/m³,13.0,Mumbai Colaba,Mumbai,False
 2019-06-19,13.5,µg/m³,38.0,Mumbai Powai,Mumbai,False
 2019-06-20,14.5,µg/m³,29.0,Mumbai Powai,Mumbai,False
 2019-06-21,16.6,µg/m³,200.0,Mumbai Powai,Mumbai,False
@@ -9057,3 +9062,4 @@ Date,PM2.5,Unit,Coverage,Station,City,High_PM25_Flag
 2026-12-21,44.7,µg/m³,83.0,Mumbai Powai,Mumbai,False
 2026-12-22,51.0,µg/m³,100.0,Mumbai Powai,Mumbai,False
 2026-12-23,54.5,µg/m³,71.0,Mumbai Powai,Mumbai,False
+2026-12-24,42.8,µg/m³,13.0,Mumbai Powai,Mumbai,False
